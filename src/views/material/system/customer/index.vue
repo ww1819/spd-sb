@@ -503,7 +503,7 @@ export default {
         customerId: undefined,
         customerName: undefined,
         customerCode: undefined,
-        tenantKey: undefined,
+        tenantKey: 'DEFAULT',
         status: '0',
         hcStatus: '0',
         hcPlannedDisableTime: undefined,
@@ -511,6 +511,7 @@ export default {
         remark: undefined
       }
       this.resetForm('form')
+      this.onTenantKeyChange(this.form.tenantKey)
     },
     onTenantKeyChange(val) {
       const item = this.tenantEnumList.find(t => t.name === val)
